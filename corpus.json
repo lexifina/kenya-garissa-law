@@ -1,0 +1,21 @@
+{
+ "corpus": "ke/garissa/acts",
+ "path": "kenya/garissa/acts",
+ "acts": 6,
+ "future_branch": "future",
+ "publisher": "County Assembly of Garissa (Kenya Gazette Supplement, Government Printer)",
+ "name": "Garissa County",
+ "code": "KE-07",
+ "language": "en",
+ "coverage": "6 acts, 6 dated versions from 2025-08-08 to 2026-11-03; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2025-08-08",
+ "record_to": "2026-11-03",
+ "checked_on": "2026-11-03",
+ "record_note": "Publisher: County Assembly of Garissa (Kenya Gazette Supplement, Government Printer).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
